@@ -16,4 +16,7 @@ dependencies {
   implementation 'androidx.webkit:webkit:1.9.0'
   implementation 'org.json:json:20230618'
 }
-chaquo { defaultConfig { pythonVersion = "3.10" } }
+chaquo {
+  defaultConfig { pythonVersion = "3.10" }
+  pip { install "todus" }
+}
