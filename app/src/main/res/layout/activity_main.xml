@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#E8F5E9" android:padding="12dp">
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="webdavid - Conecta por ToDus" android:textSize="20sp" android:textStyle="bold" android:textColor="#1B5E20" />
+  <TextView android:id="@+id/tvEstado" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Estado: Desconectado 🔴" android:textStyle="bold" android:textSize="16sp" />
+  <EditText android:id="@+id/etMiNumero" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Mi cuenta ToDus" android:text="5353783684" />
+  <EditText android:id="@+id/etServidor" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Servidor ToDus" android:text="5353014198" />
+  <Button android:id="@+id/btnConectar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="CONECTAR MI CUENTA CON EL SERVIDOR" android:backgroundTint="#2E7D32" />
+  <EditText android:id="@+id/etUrl" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Escribe JK anime o una página" android:text="JK anime" />
+  <Button android:id="@+id/btnIr" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="BUSCAR - TODO POR TODUS" android:backgroundTint="#1B5E20" />
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="HABLANDO CON EL SERVIDOR:" android:textStyle="bold" />
+  <TextView android:id="@+id/tvLog" android:layout_width="match_parent" android:layout_height="180dp" android:background="#000000" android:textColor="#00FF00" android:text="LOG:\n" android:padding="8dp" android:textSize="12sp" />
+  <WebView android:id="@+id/webView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+</LinearLayout>
